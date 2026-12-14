@@ -1,0 +1,9 @@
+#!/bin/bash
+
+# Test runner script for recursive-descent-ast-parser-bytecode-vm
+
+# Run the unit tests
+make test
+
+# Run the integration tests
+make integration_test
